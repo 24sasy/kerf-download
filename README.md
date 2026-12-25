@@ -1,53 +1,55 @@
 <div align="center">
 
-<img src="immagini/logo.png" width="96" alt="">
+<img src="images/logo.png" width="96" alt="">
 
 # Kerf
 
-**Taglia le tue clip di gioco in pochi secondi.**
+**Cut your gaming clips in seconds.**
 
-Apri la registrazione, togli quello che non serve, esporta. Fatto.
+Open the recording, drop what you don't need, export. Done.
 
-[**⬇ Scarica Kerf per Windows**](https://github.com/24sasy/kerf-download/releases/latest/download/Kerf-Setup.exe)
+[**⬇ Download Kerf for Windows**](https://github.com/24sasy/kerf-download/releases/latest/download/Kerf-Setup.exe)
 
-Gratis · Windows 10 e 11 a 64 bit · circa 84 MB
+Free · Windows 10 and 11, 64-bit · about 84 MB
 
-<img src="immagini/libreria.png" alt="La libreria di Kerf con le clip divise per gioco e per giorno">
+<img src="images/library.png" alt="The Kerf library, with clips grouped by game and by day">
 
 </div>
 
-## Cosa fa
+## What it does
 
-- **Tutte le clip in un posto.** Divise per gioco e per giorno, con ricerca e anteprime.
-- **Tagli veloci da tastiera.** Dividi, togli un pezzo e il resto si attacca da solo.
-- **Pronte per Discord.** Scegli il limite, 10 o 25 MB, e Kerf adatta la qualità al peso.
-- **Verticale per TikTok e Shorts.** Formati 9:16, 1:1, 4:5 e 16:9.
-- **Esporta come vuoi.** Qualità originale, 1080p60 o impostazioni personalizzate.
-- **I tagli restano salvati.** Chiudi e riprendi quando vuoi: il video originale non viene modificato.
-- **Si aggiorna con un clic.** Quando esce una versione nuova, te lo dice lui.
+- **All your clips in one place.** Grouped by game and by day, with search and previews.
+- **Fast cuts from the keyboard.** Split, drop a part, and the rest snaps together on its own.
+- **Ready for Discord.** Pick the limit, 10 or 25 MB, and Kerf fits the quality to the size.
+- **Vertical for TikTok and Shorts.** 9:16, 1:1, 4:5 and 16:9 formats.
+- **Export your way.** Original quality, 1080p60 or custom settings.
+- **Your cuts are saved.** Close it and pick up later: the original video is never modified.
+- **One-click updates.** When a new version is out, Kerf tells you.
 
-<img src="immagini/editor.png" alt="L'editor di Kerf con la timeline, i tagli e il pannello di esportazione">
+<img src="images/editor.png" alt="The Kerf editor, with the timeline, the cuts and the export panel">
 
-## Come si installa
+## How to install
 
-1. [Scarica `Kerf-Setup.exe`](https://github.com/24sasy/kerf-download/releases/latest/download/Kerf-Setup.exe) e aprilo.
-2. Se Windows dice che l'autore è sconosciuto, premi **Ulteriori informazioni** e poi **Esegui comunque**. Succede perché il programma non ha una firma digitale a pagamento.
-3. Scegli dove salvare le clip esportate.
+1. [Download `Kerf-Setup.exe`](https://github.com/24sasy/kerf-download/releases/latest/download/Kerf-Setup.exe) and open it.
+2. If Windows warns about an unknown publisher, click **More info**, then **Run anyway**. It happens because the app doesn't have a paid digital signature.
+3. Choose where to save your exported clips.
 
-Le registrazioni di NVIDIA (`Video\NVIDIA`) compaiono da sole. Se usi OBS, Medal o altro, premi **Cartelle** in alto e aggiungi la tua.
+NVIDIA recordings (`Videos\NVIDIA`) show up automatically. If you use OBS, Medal or something else, click the folder icon at the top (**Cartelle**) and add your own.
 
-## Scorciatoie
+> The app and its installer are currently in Italian only.
 
-| Tasto | Cosa fa |
+## Shortcuts
+
+| Key | Action |
 | --- | --- |
-| `Spazio` | Play e pausa |
-| `S` | Dividi al cursore |
-| `Q` / `W` | Taglia quello che c'è prima / dopo |
-| `X` | Togli il pezzo sotto il cursore |
-| `I` / `O` | Segna i punti A e B |
-| `←` / `→` | Un fotogramma indietro / avanti |
-| `Ctrl` + `Z` | Annulla |
+| `Space` | Play and pause |
+| `S` | Split at the playhead |
+| `Q` / `W` | Cut what comes before / after |
+| `X` | Remove the part under the playhead |
+| `I` / `O` | Set points A and B |
+| `←` / `→` | One frame back / forward |
+| `Ctrl` + `Z` | Undo |
 
 ---
 
-<sub>Kerf include <a href="https://ffmpeg.org">FFmpeg</a>, distribuito con licenza GPL: la licenza e il link ai sorgenti sono nella cartella del programma. Le clip negli screenshot sono dimostrative.</sub>
+<sub>Kerf includes <a href="https://ffmpeg.org">FFmpeg</a>, distributed under the GPL: its license and the link to its source code are in the program folder. The clips in the screenshots are demo clips.</sub>
