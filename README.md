@@ -34,9 +34,7 @@ Free · Windows 10 and 11, 64-bit · about 84 MB
 2. If Windows warns about an unknown publisher, click **More info**, then **Run anyway**. It happens because the app doesn't have a paid digital signature.
 3. Choose where to save your exported clips.
 
-NVIDIA recordings (`Videos\NVIDIA`) show up automatically. If you use OBS, Medal or something else, click the folder icon at the top (**Cartelle**) and add your own.
-
-> The app and its installer are currently in Italian only.
+NVIDIA recordings (`Videos\NVIDIA`) show up automatically. If you use OBS, Medal or something else, click the folder icon at the top and add your own folder.
 
 ## Shortcuts
 
