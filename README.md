@@ -8,7 +8,7 @@
 
 Open the recording, drop what you don't need, export. Done.
 
-[**⬇ Download Skav for Windows**](https://github.com/24sasy/kerf-download/releases/latest/download/Skav-Setup.exe)
+[**⬇ Download Skav for Windows**](https://github.com/24sasy/skav/releases/latest/download/Skav-Setup.exe)
 
 Free · Windows 10 and 11, 64-bit · about 42 MB
 
@@ -39,13 +39,11 @@ https://github.com/user-attachments/assets/0252749f-c035-42dc-a795-7ddf6ce0dc5a
 
 ## How to install
 
-1. [Download `Skav-Setup.exe`](https://github.com/24sasy/kerf-download/releases/latest/download/Skav-Setup.exe) and open it.
+1. [Download `Skav-Setup.exe`](https://github.com/24sasy/skav/releases/latest/download/Skav-Setup.exe) and open it.
 2. If Windows warns about an unknown publisher, click **More info**, then **Run anyway**. It happens because the app doesn't have a paid digital signature.
 3. Choose where to save your exported clips.
 
 NVIDIA recordings (`Videos\NVIDIA`) show up automatically. If you use OBS, Medal or something else, open Settings (the gear at the top), then **Folders**, and add your own.
-
-**Already have Kerf?** It's the same app with a new name. Open it and press **Update**: your folders, settings and cuts stay where they are.
 
 ## Shortcuts
 
