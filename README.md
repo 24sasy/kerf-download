@@ -25,6 +25,7 @@ https://github.com/user-attachments/assets/d47866ba-261c-449b-86f5-d1307a2c2af4
 - **Vertical for TikTok and Shorts.** 9:16, 1:1, 4:5 and 16:9 formats.
 - **Export your way.** Original quality, 1080p60 or custom settings.
 - **Your cuts are saved.** Close it and pick up later: the original video is never modified.
+- **Six languages.** English, Italian, Spanish, French, German and Portuguese.
 - **One-click updates.** When a new version is out, Kerf tells you.
 
 <img src="images/library.png" alt="The Kerf library, with clips grouped by game and by day">
@@ -37,7 +38,7 @@ https://github.com/user-attachments/assets/d47866ba-261c-449b-86f5-d1307a2c2af4
 2. If Windows warns about an unknown publisher, click **More info**, then **Run anyway**. It happens because the app doesn't have a paid digital signature.
 3. Choose where to save your exported clips.
 
-NVIDIA recordings (`Videos\NVIDIA`) show up automatically. If you use OBS, Medal or something else, click the folder icon at the top and add your own folder.
+NVIDIA recordings (`Videos\NVIDIA`) show up automatically. If you use OBS, Medal or something else, open Settings (the gear at the top), then **Folders**, and add your own.
 
 ## Shortcuts
 
@@ -50,6 +51,13 @@ NVIDIA recordings (`Videos\NVIDIA`) show up automatically. If you use OBS, Medal
 | `I` / `O` | Set points A and B |
 | `←` / `→` | One frame back / forward |
 | `Ctrl` + `Z` | Undo |
+
+## Team
+
+<table><tr>
+<td align="center" width="180"><a href="https://github.com/24sasy"><img src="https://avatars.githubusercontent.com/u/289224070?s=144" width="72" alt=""><br><b>24sasy</b></a><br><sub>Owner and developer</sub></td>
+<td align="center" width="180"><a href="https://github.com/d4ves-eng"><img src="https://avatars.githubusercontent.com/u/373717362?s=144" width="72" alt=""><br><b>d4ves-eng</b></a><br><sub>Designer and tester</sub></td>
+</tr></table>
 
 ---
 
