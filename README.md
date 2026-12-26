@@ -28,7 +28,7 @@ https://github.com/user-attachments/assets/0252749f-c035-42dc-a795-7ddf6ce0dc5a
 - **Clean up in one go.** Drag over the clips, or click a day to pick them all, and send them to the Recycle Bin together.
 - **Your cuts are saved.** Close it and pick up later: the original video is never modified.
 - **In your language.** English, Italian, Spanish, French, German and Portuguese.
-- **Your settings, in one place.** Language, folders, shortcuts, and what the X does: minimize Skav or quit it.
+- **Your settings, in one place.** Language, dark or light theme, folders, shortcuts, and what the X does: minimize Skav or quit it.
 - **Easy to start.** A short animated guide shows how it works the first time you open it.
 - **Light.** Opens in a moment and takes about 135 MB on your PC.
 - **One-click updates.** When a new version is out, Skav tells you.
