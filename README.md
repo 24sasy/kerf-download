@@ -18,8 +18,9 @@ https://github.com/user-attachments/assets/d47866ba-261c-449b-86f5-d1307a2c2af4
 
 ## What it does
 
-- **All your clips in one place.** Grouped by game and by day, with search and previews.
+- **All your clips in one place.** Grouped by game and by day, with your exports in their own tab.
 - **Fast cuts from the keyboard.** Split, drop a part, and the rest snaps together on its own.
+- **Volume, part by part.** Turn a part up or down, or mute it.
 - **Ready for Discord.** Pick the limit, 10 or 25 MB, and Kerf fits the quality to the size.
 - **Vertical for TikTok and Shorts.** 9:16, 1:1, 4:5 and 16:9 formats.
 - **Export your way.** Original quality, 1080p60 or custom settings.
@@ -52,10 +53,10 @@ NVIDIA recordings (`Videos\NVIDIA`) show up automatically. If you use OBS, Medal
 
 ---
 
-<sub>Kerf includes <a href="https://ffmpeg.org">FFmpeg</a>, distributed under the GPL: its license and the link to its source code are in the program folder. The clips in the screenshots are demo clips.</sub>
+<sub>Kerf includes <a href="https://ffmpeg.org">FFmpeg</a>, distributed under the GPL: its license and the link to its source code are in the program folder.</sub>
 
 <details>
-<summary><sub>Gameplay credits for the video</sub></summary>
+<summary><sub>Gameplay credits for the video and the screenshots</sub></summary>
 
 Clips trimmed and edited, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/):
 
