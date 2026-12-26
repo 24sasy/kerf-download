@@ -12,7 +12,7 @@ Open the recording, drop what you don't need, export. Done.
 
 Free · Windows 10 and 11, 64-bit · about 84 MB
 
-https://github.com/user-attachments/assets/d47866ba-261c-449b-86f5-d1307a2c2af4
+https://github.com/user-attachments/assets/d7500fe3-7fc9-45e7-9a35-6d5b1bb799e5
 
 </div>
 
