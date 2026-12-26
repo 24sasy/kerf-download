@@ -12,7 +12,7 @@ Open the recording, drop what you don't need, export. Done.
 
 Free · Windows 10 and 11, 64-bit · about 84 MB
 
-<img src="images/library.png" alt="The Kerf library, with clips grouped by game and by day">
+https://github.com/user-attachments/assets/d47866ba-261c-449b-86f5-d1307a2c2af4
 
 </div>
 
@@ -25,6 +25,8 @@ Free · Windows 10 and 11, 64-bit · about 84 MB
 - **Export your way.** Original quality, 1080p60 or custom settings.
 - **Your cuts are saved.** Close it and pick up later: the original video is never modified.
 - **One-click updates.** When a new version is out, Kerf tells you.
+
+<img src="images/library.png" alt="The Kerf library, with clips grouped by game and by day">
 
 <img src="images/editor.png" alt="The Kerf editor, with the timeline, the cuts and the export panel">
 
@@ -51,3 +53,20 @@ NVIDIA recordings (`Videos\NVIDIA`) show up automatically. If you use OBS, Medal
 ---
 
 <sub>Kerf includes <a href="https://ffmpeg.org">FFmpeg</a>, distributed under the GPL: its license and the link to its source code are in the program folder. The clips in the screenshots are demo clips.</sub>
+
+<details>
+<summary><sub>Gameplay credits for the video</sub></summary>
+
+Clips trimmed and edited, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/):
+
+- "The Witcher 3 Wild Hunt - Gameplay (PAX East 2015 English Trailer)" by BANDAI NAMCO Europe, CC BY 3.0: https://commons.wikimedia.org/wiki/File:The_Witcher_3_Wild_Hunt_-_Gameplay_(PAX_East_2015_English_Trailer).webm
+- "Dragon's Dogma 2 - Archer Gameplay" by Capcom France, CC BY 3.0: https://commons.wikimedia.org/wiki/File:Dragon%27s_Dogma_2_-_Archer_Gameplay.webm
+- "GRID Autosport - Launch Trailer" by Bandai Namco Entertainment America, CC BY 3.0: https://commons.wikimedia.org/wiki/File:GRID_Autosport_-_Launch_Trailer.webm
+- "ELDEN RING — Free Colosseum Update Trailer" by Bandai Namco Entertainment America, CC BY 3.0: https://commons.wikimedia.org/wiki/File:ELDEN_RING_%E2%80%94_Free_Colosseum_Update_Trailer.webm
+- "ACE COMBAT 7- SKIES UNKNOWN - E3 2018 Trailer - PS4, X1, PC" by Bandai Namco Entertainment America, CC BY 3.0: https://commons.wikimedia.org/wiki/File:ACE_COMBAT_7-_SKIES_UNKNOWN_-_E3_2018_Trailer_-_PS4,_X1,_PC.webm
+- "DRAGON BALL FighterZ - E3 2017 Trailer XB1, PS4, PC (oBI0MU73nlc)" by Bandai Namco, CC BY 3.0: https://commons.wikimedia.org/wiki/File:DRAGON_BALL_FighterZ_-_E3_2017_Trailer_XB1,_PS4,_PC_(oBI0MU73nlc).webm
+- "Dark Souls III The Ringed City DLC Gameplay Video" by Bandai Namco Entertainment America, CC BY 3.0: https://commons.wikimedia.org/wiki/File:Dark_Souls_III_The_Ringed_City_DLC_Gameplay_Video_.webm
+
+Kerf is not affiliated with or endorsed by the publishers of these games.
+
+</details>
