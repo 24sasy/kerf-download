@@ -24,6 +24,7 @@ https://github.com/user-attachments/assets/d47866ba-261c-449b-86f5-d1307a2c2af4
 - **Ready for Discord.** Pick the limit, 10 or 25 MB, and Kerf fits the quality to the size.
 - **Vertical for TikTok and Shorts.** 9:16, 1:1, 4:5 and 16:9 formats.
 - **Export your way.** Original quality, 1080p60 or custom settings.
+- **No leftovers.** After each export Kerf asks if you want to keep the original clip or delete it.
 - **Clean up in one go.** Drag over the clips, or click a day to pick them all, and send them to the Recycle Bin together.
 - **Your cuts are saved.** Close it and pick up later: the original video is never modified.
 - **In your language.** English, Italian, Spanish, French, German and Portuguese.
