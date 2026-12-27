@@ -8,11 +8,11 @@
 
 Find the moment, cut the rest, export. Done.
 
-[**⬇ Download Miter for Windows**](https://github.com/24sasy/skav/releases/latest/download/Miter-Setup.exe)
+[**⬇ Download Miter for Windows**](https://github.com/24sasy/miter/releases/latest/download/Miter-Setup.exe)
 
 Free · Windows 10 and 11, 64-bit · about 42 MB
 
-https://github.com/user-attachments/assets/53a09ad8-81d5-4fde-8ac2-4747e6269a85
+https://github.com/user-attachments/assets/f34b6610-1169-4fea-b4ba-06fd5795987a
 
 </div>
 
@@ -45,7 +45,7 @@ Miter is the new name of Skav. Click **Update** in Skav and it reopens as Miter,
 
 ## How to install
 
-1. [Download `Miter-Setup.exe`](https://github.com/24sasy/skav/releases/latest/download/Miter-Setup.exe) and open it.
+1. [Download `Miter-Setup.exe`](https://github.com/24sasy/miter/releases/latest/download/Miter-Setup.exe) and open it.
 2. If Windows warns about an unknown publisher, click **More info**, then **Run anyway**. It happens because the app doesn't have a paid digital signature.
 3. Choose where to save your exported clips.
 
@@ -81,7 +81,7 @@ NVIDIA recordings (`Videos\NVIDIA`) show up automatically. If you use OBS, Medal
 <details>
 <summary><sub>Music and gameplay credits for the video and the screenshots</sub></summary>
 
-Music: "Momentum" by [Beat Mekanik](https://freemusicarchive.org/music/beat-mekanik/single/momentum-3), slowed down and edited, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Music: "Senseless" by [Beat Mekanik](https://freemusicarchive.org/music/beat-mekanik/single/senseless), slightly sped up and edited, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Gameplay: clips trimmed and edited, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/):
 
