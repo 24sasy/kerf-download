@@ -12,16 +12,17 @@ Find the moment, cut the rest, export. Done.
 
 Free · Windows 10 and 11, 64-bit · about 42 MB
 
-https://github.com/user-attachments/assets/5f2ccbba-fd0b-4af9-8ce1-b89f70c77b1b
+https://github.com/user-attachments/assets/0e7f482d-98af-4ca9-ab43-e820f0fff6cf
 
 </div>
 
 ## What it does
 
 - **All your clips in one place.** Grouped by game and by day, with search, favorites, and your exports in their own tab.
+- **The loud moments, already found.** Miter marks where the sound jumps, in any game. Press `R` to watch only those and keep the ones you like: 20 minutes take about a minute and a half.
 - **Fast cuts from the keyboard.** Split, drop a part, and the rest snaps together on its own.
 - **Volume, part by part.** Turn a part up or down, or mute it.
-- **Ready for Discord.** Pick the limit, 10 or 25 MB, and Miter fits the quality to the size.
+- **One key to Discord.** Press `C`: Miter makes the clip fit in 10, 20 or 50 MB and copies it. Paste it in the chat with `Ctrl` + `V`.
 - **Every shape, seen before you export.** Pick 9:16, 1:1, 4:5 or 16:9 and the video takes that shape right away: with a blurred background, or cropped where you want.
 - **Follow the action.** Every part of a clip has its own framing, so in vertical the shot stays on what matters.
 - **Keep cutting while it exports.** Clips line up in a queue and come out one after the other.
@@ -61,8 +62,14 @@ NVIDIA recordings (`Videos\NVIDIA`) show up automatically. If you use OBS, Medal
 | `S` | Split at the playhead |
 | `Q` / `W` | Cut what comes before / after |
 | `X` | Remove the part under the playhead |
+| `C` | Copy for Discord |
+| `R` | Review the loud moments |
+| `M` / `Shift` + `M` | Next / previous loud moment |
 | `I` / `O` | Set points A and B |
+| `Enter` | Keep only what is between A and B |
 | `←` / `→` | One frame back / forward |
+| `Shift` + `←` / `→` | Previous / next clip |
+| `F` | Video in the whole window |
 | `Ctrl` + `Z` / `Y` | Undo / redo |
 | `Ctrl` + `F` | Search the library |
 | `Ctrl` + wheel | Zoom the timeline |
