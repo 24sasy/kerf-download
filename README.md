@@ -18,11 +18,13 @@ https://github.com/user-attachments/assets/dfff25d2-38d2-4926-ada0-1f91584c8721
 
 ## What it does
 
-- **All your clips in one place.** Grouped by game and by day, with your exports in their own tab.
+- **All your clips in one place.** Grouped by game and by day, with search, favorites, and your exports in their own tab.
 - **Fast cuts from the keyboard.** Split, drop a part, and the rest snaps together on its own.
 - **Volume, part by part.** Turn a part up or down, or mute it.
 - **Ready for Discord.** Pick the limit, 10 or 25 MB, and Miter fits the quality to the size.
 - **Every shape, seen before you export.** Pick 9:16, 1:1, 4:5 or 16:9 and the video takes that shape right away: with a blurred background, or cropped where you want.
+- **Follow the action.** Every part of a clip has its own framing, so in vertical the shot stays on what matters.
+- **Keep cutting while it exports.** Clips line up in a queue and come out one after the other.
 - **Export your way.** Original quality, 1080p60 or custom settings.
 - **No leftovers.** After each export Miter asks if you want to keep the original clip or delete it.
 - **Clean up in one go.** Drag over the clips, or click a day to pick them all, and send them to the Recycle Bin together.
@@ -61,7 +63,8 @@ NVIDIA recordings (`Videos\NVIDIA`) show up automatically. If you use OBS, Medal
 | `X` | Remove the part under the playhead |
 | `I` / `O` | Set points A and B |
 | `←` / `→` | One frame back / forward |
-| `Ctrl` + `Z` | Undo |
+| `Ctrl` + `Z` / `Y` | Undo / redo |
+| `Ctrl` + `F` | Search the library |
 | `Ctrl` + wheel | Zoom the timeline |
 | `Ctrl` + `A` | Select all the clips in the library |
 | `Del` | Move the selected clips to the Recycle Bin |
