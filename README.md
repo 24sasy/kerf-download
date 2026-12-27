@@ -2,17 +2,17 @@
 
 <img src="images/logo.png" width="96" alt="">
 
-# Skav
+# Miter
 
 **Cut your gaming clips in seconds.**
 
-Open the recording, drop what you don't need, export. Done.
+Find the moment, cut the rest, export. Done.
 
-[**⬇ Download Skav for Windows**](https://github.com/24sasy/skav/releases/latest/download/Skav-Setup.exe)
+[**⬇ Download Miter for Windows**](https://github.com/24sasy/skav/releases/latest/download/Miter-Setup.exe)
 
 Free · Windows 10 and 11, 64-bit · about 42 MB
 
-https://github.com/user-attachments/assets/0252749f-c035-42dc-a795-7ddf6ce0dc5a
+https://github.com/user-attachments/assets/53a09ad8-81d5-4fde-8ac2-4747e6269a85
 
 </div>
 
@@ -21,25 +21,31 @@ https://github.com/user-attachments/assets/0252749f-c035-42dc-a795-7ddf6ce0dc5a
 - **All your clips in one place.** Grouped by game and by day, with your exports in their own tab.
 - **Fast cuts from the keyboard.** Split, drop a part, and the rest snaps together on its own.
 - **Volume, part by part.** Turn a part up or down, or mute it.
-- **Ready for Discord.** Pick the limit, 10 or 25 MB, and Skav fits the quality to the size.
-- **Vertical for TikTok and Shorts.** 9:16, 1:1, 4:5 and 16:9 formats.
+- **Ready for Discord.** Pick the limit, 10 or 25 MB, and Miter fits the quality to the size.
+- **Every shape, seen before you export.** Pick 9:16, 1:1, 4:5 or 16:9 and the video takes that shape right away: with a blurred background, or cropped where you want.
 - **Export your way.** Original quality, 1080p60 or custom settings.
-- **No leftovers.** After each export Skav asks if you want to keep the original clip or delete it.
+- **No leftovers.** After each export Miter asks if you want to keep the original clip or delete it.
 - **Clean up in one go.** Drag over the clips, or click a day to pick them all, and send them to the Recycle Bin together.
 - **Your cuts are saved.** Close it and pick up later: the original video is never modified.
 - **In your language.** English, Italian, Spanish, French, German and Portuguese.
-- **Your settings, in one place.** Language, dark or light theme, folders, shortcuts, and what the X does: minimize Skav or quit it.
+- **Your settings, in one place.** Language, dark or light theme, folders, shortcuts, and what the X does: minimize Miter or quit it.
 - **Easy to start.** A short animated guide shows how it works the first time you open it.
 - **Light.** Opens in a moment and takes about 135 MB on your PC.
-- **One-click updates.** When a new version is out, Skav tells you.
+- **One-click updates.** When a new version is out, Miter tells you.
 
-<img src="images/library.png" alt="The Skav library, with clips grouped by game and by day">
+<img src="images/library.png" alt="The Miter library, with clips grouped by game and by day">
 
-<img src="images/editor.png" alt="The Skav editor, with the timeline, the cuts and the export panel">
+<img src="images/editor.png" alt="The Miter editor, with the timeline, the cuts and the export panel">
+
+<img src="images/shapes.png" alt="A clip cropped to 9:16 for TikTok, shown in the editor before it is exported">
+
+## Coming from Skav?
+
+Miter is the new name of Skav. Click **Update** in Skav and it reopens as Miter, with your folders, settings and cuts still there.
 
 ## How to install
 
-1. [Download `Skav-Setup.exe`](https://github.com/24sasy/skav/releases/latest/download/Skav-Setup.exe) and open it.
+1. [Download `Miter-Setup.exe`](https://github.com/24sasy/skav/releases/latest/download/Miter-Setup.exe) and open it.
 2. If Windows warns about an unknown publisher, click **More info**, then **Run anyway**. It happens because the app doesn't have a paid digital signature.
 3. Choose where to save your exported clips.
 
@@ -70,12 +76,14 @@ NVIDIA recordings (`Videos\NVIDIA`) show up automatically. If you use OBS, Medal
 
 ---
 
-<sub>Skav includes <a href="https://ffmpeg.org">FFmpeg</a>, distributed under the GPL: its license and the link to its source code are in the program folder.</sub>
+<sub>Miter includes <a href="https://ffmpeg.org">FFmpeg</a>, distributed under the GPL: its license and the link to its source code are in the program folder.</sub>
 
 <details>
-<summary><sub>Gameplay credits for the video and the screenshots</sub></summary>
+<summary><sub>Music and gameplay credits for the video and the screenshots</sub></summary>
 
-Clips trimmed and edited, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/):
+Music: "Momentum" by [Beat Mekanik](https://freemusicarchive.org/music/beat-mekanik/single/momentum-3), slowed down and edited, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Gameplay: clips trimmed and edited, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/):
 
 - "The Witcher 3 Wild Hunt - Gameplay (PAX East 2015 English Trailer)" by BANDAI NAMCO Europe, CC BY 3.0: https://commons.wikimedia.org/wiki/File:The_Witcher_3_Wild_Hunt_-_Gameplay_(PAX_East_2015_English_Trailer).webm
 - "Dragon's Dogma 2 - Archer Gameplay" by Capcom France, CC BY 3.0: https://commons.wikimedia.org/wiki/File:Dragon%27s_Dogma_2_-_Archer_Gameplay.webm
@@ -85,6 +93,6 @@ Clips trimmed and edited, licensed under [CC BY 3.0](https://creativecommons.org
 - "DRAGON BALL FighterZ - E3 2017 Trailer XB1, PS4, PC (oBI0MU73nlc)" by Bandai Namco, CC BY 3.0: https://commons.wikimedia.org/wiki/File:DRAGON_BALL_FighterZ_-_E3_2017_Trailer_XB1,_PS4,_PC_(oBI0MU73nlc).webm
 - "Dark Souls III The Ringed City DLC Gameplay Video" by Bandai Namco Entertainment America, CC BY 3.0: https://commons.wikimedia.org/wiki/File:Dark_Souls_III_The_Ringed_City_DLC_Gameplay_Video_.webm
 
-Skav is not affiliated with or endorsed by the publishers of these games.
+Miter is not affiliated with or endorsed by the publishers of these games.
 
 </details>
