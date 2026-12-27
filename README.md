@@ -12,7 +12,7 @@ Find the moment, cut the rest, export. Done.
 
 Free · Windows 10 and 11, 64-bit · about 42 MB
 
-https://github.com/user-attachments/assets/f34b6610-1169-4fea-b4ba-06fd5795987a
+https://github.com/user-attachments/assets/dfff25d2-38d2-4926-ada0-1f91584c8721
 
 </div>
 
@@ -81,7 +81,7 @@ NVIDIA recordings (`Videos\NVIDIA`) show up automatically. If you use OBS, Medal
 <details>
 <summary><sub>Music and gameplay credits for the video and the screenshots</sub></summary>
 
-Music: "Senseless" by [Beat Mekanik](https://freemusicarchive.org/music/beat-mekanik/single/senseless), slightly sped up and edited, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Music: "Office Plants" by [1000 Handz](https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-corporatead-instrumentals/office-plants), shortened, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Gameplay: clips trimmed and edited, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/):
 
