@@ -12,7 +12,7 @@ Find the moment, cut the rest, export. Done.
 
 Free · Windows 10 and 11, 64-bit · about 42 MB
 
-https://github.com/user-attachments/assets/dfff25d2-38d2-4926-ada0-1f91584c8721
+https://github.com/user-attachments/assets/5f2ccbba-fd0b-4af9-8ce1-b89f70c77b1b
 
 </div>
 
