@@ -27,7 +27,7 @@ https://github.com/user-attachments/assets/0e7f482d-98af-4ca9-ab43-e820f0fff6cf
 - **Follow the action.** Every part of a clip has its own framing, so in vertical the shot stays on what matters.
 - **Keep cutting while it exports.** Clips line up in a queue and come out one after the other.
 - **Export your way.** Original quality, 1080p60 or custom settings.
-- **No leftovers.** After each export Miter asks if you want to keep the original clip or delete it.
+- **No leftovers.** When you are done with a recording, **Delete original** sends it to the Recycle Bin. It always asks first.
 - **Clean up in one go.** Drag over the clips, or click a day to pick them all, and send them to the Recycle Bin together.
 - **Your cuts are saved.** Close it and pick up later: the original video is never modified.
 - **In your language.** English, Italian, Spanish, French, German and Portuguese.
